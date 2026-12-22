@@ -8,7 +8,7 @@ import java.nio.file.Paths
 object MyAppTest extends TinyLog {
 
   def main(args: Array[String]): Unit = {
-    TinyLog.init(Paths.get("target/simplelog.log"))
+    TinyLog.init(Paths.get("../target/core/simplelog.log"))
     logTrace("trace")
     logConfig("config")
     logError("severe")
