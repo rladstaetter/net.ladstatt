@@ -12,3 +12,7 @@ how-to-deploy.txt
 
 # Durable local artifacts and recovery evidence; target/ remains disposable.
 /artifacts/
+
+# Local files and tool output
+/.mvn/repository/
+/.scalex/
